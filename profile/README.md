@@ -158,7 +158,7 @@ flowchart LR
 | Design (UI/UX) | 이수민 |
 | AI | 김채연 |
 | Frontend | 박지현 · 김도연 · 김은지 |
-| Backend | 박지현 · 지현아 · 남예은 |
+| Backend | 박지현 · 남예은 · 지현아 |
 
 <br />
 
